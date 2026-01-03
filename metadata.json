@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 进球天才 (GoalGenius): AI 足球预测",
+  "description": "基于 Gemini 3 Pro 的高性能足球分析与预测工具，结合实时搜索获取最新的比赛数据和球队新闻。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
